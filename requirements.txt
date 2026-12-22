@@ -1,0 +1,5 @@
+pypdf
+openpyxl
+curl_cffi
+beautifulsoup4
+plotly
