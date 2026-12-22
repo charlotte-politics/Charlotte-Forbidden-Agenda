@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+results.txt
+analysis.csv
+crawl_output.txt
+pdfs/
+text/
+*.xlsx
+*.pdf
+
