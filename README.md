@@ -16,11 +16,15 @@ A Python toolkit for collecting Charlotte City Council agendas and attachments f
 ## Quick start
 
 ```bash
-python charlotte_agendas.py 60
+pip install -r requirements.txt
+python check.py
+python charlotte_agendas.py 60 > results.txt
 python analyze.py
 python money.py
+python transactions.py
 python report.py
 python patterns.py
+python visualize.py
 
 or
 
